@@ -51,7 +51,7 @@ CONVERT_CALQUES = [
     (re.compile(r"\bhắn\s+(?:ca ca|muội muội|sư tôn|phụ thân|mẫu thân)\b", re.I), "untranslated '他的' calque ('hắn ca ca')"),
     (re.compile(r"\bta\s+(?:ca ca|muội muội|phụ thân|mẫu thân)\b", re.I), "untranslated '我的' calque"),
     (re.compile(r"\btại\s+[^\n,.!?]{2,30}\s+bên trong\b", re.I), "convert calque 'tại ... bên trong'"),
-    (re.compile(r"\banh ấy\b|\bcậu ấy\b|\bcô ấy\b", re.I), "modern pronoun in xianxia prose"),
+    (re.compile(r"(?<!bồ công )\banh ấy\b|\bcậu ấy\b|\bcô ấy\b", re.I), "modern pronoun in xianxia prose"),
     (re.compile(r"\b(?:đươmg|khômg|khônh)\b", re.I), "Vietnamese typo"),
 ]
 
@@ -137,6 +137,8 @@ def casing_drift(paragraphs: list[str], vi_terms: list[str]) -> list[tuple[int, 
                 def mask(m, term=term):
                     got = m.group(0)
                     if exact and got != term:
+                        return got
+                    if term == "Tinh Hoàn" and p[:m.start()].lower().endswith("thủy "):
                         return got
                     if not same_but_first_letter(got, term):
                         hits.append((i, got, term))

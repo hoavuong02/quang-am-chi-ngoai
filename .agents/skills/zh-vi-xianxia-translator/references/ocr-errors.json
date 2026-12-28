@@ -76,6 +76,7 @@
     {"id": "word-jieshu", "cat": "word", "pattern": "这对决，并未解释", "fix": "并未结束", "status": "confirmed", "origin": "new"},
     {"id": "word-suoyi", "cat": "word", "pattern": "“所有(?=，封印与否)", "fix": "所以", "status": "confirmed", "origin": "new"},
     {"id": "word-xiangqian", "cat": "word", "pattern": "向前灵宝", "fix": "镶嵌灵宝", "status": "confirmed", "origin": "new"},
+    {"id": "word-xiche", "cat": "word", "pattern": "吸撤", "fix": "吸扯", "status": "confirmed", "origin": "new"},
 
     {"id": "junk-paren", "cat": "junk", "pattern": "\\(\\)", "fix": "xóa và nối câu", "status": "confirmed", "origin": "skill"},
     {"id": "junk-pager", "cat": "junk", "pattern": "这章没有结束，请点击下一页|本小章还未完", "fix": "xóa", "status": "confirmed", "origin": "skill"},
