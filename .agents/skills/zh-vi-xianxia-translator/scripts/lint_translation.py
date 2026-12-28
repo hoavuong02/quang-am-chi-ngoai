@@ -81,6 +81,8 @@ GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "离夏": ("距离夏仙",),
     "知更": ("认知更", "感知更", "全知更"),
     "黑天": ("黑天与白昼",),
+    "人族": ("类人族",),
+    "千军": ("上千军团",),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)

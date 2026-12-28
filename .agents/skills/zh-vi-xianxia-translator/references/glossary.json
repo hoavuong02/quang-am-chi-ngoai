@@ -217,7 +217,14 @@
     "血云道人": "Huyết Vân đạo nhân",
     "寂道真君": "Tịch Đạo Chân Quân",
     "寂道仙君": "Tịch Đạo Tiên Quân",
-    "将主": "Tướng Chủ"
+    "将主": "Tướng Chủ",
+    "真翌真神": "Chân Dực Chân Thần",
+    "真翌": "Chân Dực",
+    "玉面真神": "Ngọc Diện Chân Thần",
+    "极青真君": "Cực Thanh Chân Quân",
+    "永恒神皇": "Vĩnh Hằng Thần Hoàng",
+    "觅明神主": "Mịch Minh Thần Chủ",
+    "飞宇": "Phi Vũ"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -391,7 +398,12 @@
     "替灵星": "Thế Linh tinh",
     "神灵监狱": "ngục giam Thần Linh",
     "天无带": "Thiên Vô đới",
-    "无尽海": "Vô Tận Hải"
+    "无尽海": "Vô Tận Hải",
+    "左翼战区": "chiến khu Tả Dực",
+    "记忆海": "Ký Ức hải",
+    "真名长河": "Chân Danh trường hà",
+    "巨红星": "Cự Hồng tinh",
+    "星宫": "Tinh cung"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -666,7 +678,13 @@
     "从神": "tòng thần",
     "道幡": "đạo phiên",
     "道种": "đạo chủng",
-    "仙基": "tiên cơ"
+    "仙基": "tiên cơ",
+    "神格": "thần cách",
+    "源孽": "Nguyên Nghiệt",
+    "神引": "thần dẫn",
+    "残月": "Tàn Nguyệt",
+    "玄幽炼神诀": "Huyền U Luyện Thần Quyết",
+    "平行宪": "Bình Hành hiến"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",

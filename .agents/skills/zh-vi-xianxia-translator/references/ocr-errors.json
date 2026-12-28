@@ -79,6 +79,8 @@
     {"id": "word-xiangqian", "cat": "word", "pattern": "向前灵宝", "fix": "镶嵌灵宝", "status": "confirmed", "origin": "new"},
     {"id": "word-xiche", "cat": "word", "pattern": "吸撤", "fix": "吸扯", "status": "confirmed", "origin": "new"},
     {"id": "word-boyi", "cat": "word", "pattern": "博奔", "fix": "博弈", "status": "confirmed", "origin": "new"},
+    {"id": "word-wenlu", "cat": "word", "pattern": "纹洛", "fix": "纹路", "status": "confirmed", "origin": "new"},
+    {"id": "word-suosi", "cat": "word", "pattern": "琐死", "fix": "锁死", "status": "confirmed", "origin": "new"},
 
     {"id": "junk-paren", "cat": "junk", "pattern": "\\(\\)", "fix": "xóa và nối câu", "status": "confirmed", "origin": "skill"},
     {"id": "junk-pager", "cat": "junk", "pattern": "这章没有结束，请点击下一页|本小章还未完", "fix": "xóa", "status": "confirmed", "origin": "skill"},
