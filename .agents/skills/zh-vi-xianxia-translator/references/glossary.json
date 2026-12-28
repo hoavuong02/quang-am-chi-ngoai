@@ -143,7 +143,10 @@
     "老太监": "lão thái giám",
     "太子太傅": "Thái tử Thái phó",
     "灵音之主": "Linh Âm chi chủ",
-    "焚火": "Phần Hỏa"
+    "焚火": "Phần Hỏa",
+    "陈飞": "Trần Phi",
+    "云家老祖": "Vân gia lão tổ",
+    "金鼠": "Kim Thử"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -189,6 +192,7 @@
     "主宰山": "Chủ Tể sơn",
     "仙宫": "Tiên cung",
     "仙术殿": "Tiên Thuật điện",
+    "仙术大殿": "Tiên Thuật đại điện",
     "圣地": "Thánh địa",
     "原始母星": "Nguyên Thủy Mẫu tinh",
     "皇家地牢": "Hoàng gia địa lao",
@@ -452,7 +456,10 @@
     "天刀": "Thiên Đao",
     "大天罡": "Đại Thiên Cương",
     "离夏历": "lịch Ly Hạ",
-    "朝霞光": "Triêu Hà quang"
+    "朝霞光": "Triêu Hà quang",
+    "六贼仙术": "Lục Tặc tiên thuật",
+    "离今太兽": "Ly Kim thái thú",
+    "离今之兽": "Ly Kim chi thú"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
