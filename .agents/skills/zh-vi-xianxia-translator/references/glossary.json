@@ -195,7 +195,15 @@
     "狐美人": "Hồ Mỹ Nhân",
     "公孙青木": "Công Tôn Thanh Mộc",
     "九岸之女": "Cửu Ngạn chi nữ",
-    "神厄": "Thần Ách"
+    "神厄": "Thần Ách",
+    "湛卢仙主": "Trạm Lư Tiên Chủ",
+    "灵珂仙君": "Linh Kha Tiên Quân",
+    "浑天之皇": "Hỗn Thiên chi hoàng",
+    "筹物使": "Trù Vật sứ",
+    "十一仙主": "Thập Nhất Tiên Chủ",
+    "蓝凫仙君": "Lam Phù Tiên Quân",
+    "陈霸天": "Trần Bá Thiên",
+    "昆吾": "Côn Ngô"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -350,7 +358,20 @@
     "九岸洞天": "Cửu Ngạn động thiên",
     "极宫": "Cực cung",
     "极光大殿": "Cực Quang đại điện",
-    "真君宫": "Chân Quân cung"
+    "真君宫": "Chân Quân cung",
+    "天外天": "Thiên Ngoại Thiên",
+    "九岸天": "Cửu Ngạn Thiên",
+    "极光天外天": "Cực Quang Thiên Ngoại Thiên",
+    "灵光天外天": "Linh Quang Thiên Ngoại Thiên",
+    "九岸仙宫": "Cửu Ngạn Tiên cung",
+    "墨阳宇宙": "Mặc Dương vũ trụ",
+    "墨土": "Mặc Thổ",
+    "浑天宇宙": "Hỗn Thiên vũ trụ",
+    "浑天皇宫": "Hỗn Thiên hoàng cung",
+    "接引宇宙": "Tiếp Dẫn vũ trụ",
+    "道炼宇宙": "Đạo Luyện vũ trụ",
+    "英仙陵": "Anh Tiên lăng",
+    "神国": "thần quốc"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -413,7 +434,10 @@
     "云门家族": "gia tộc Vân Môn",
     "地灵一族": "tộc Địa Linh",
     "毒道司": "Độc Đạo ti",
-    "远山家": "Viễn Sơn gia"
+    "远山家": "Viễn Sơn gia",
+    "浑天皇族": "Hỗn Thiên hoàng tộc",
+    "浑天族": "Hỗn Thiên tộc",
+    "筹物司": "Trù Vật ti"
   },
   "cultivation_and_concepts": {
     "凝气": "Ngưng Khí",
@@ -609,7 +633,13 @@
     "秩序之宪": "Trật Tự chi hiến",
     "并宇叠宙": "Tịnh Vũ Điệp Trụ",
     "烙神令": "Lạc Thần lệnh",
-    "梦土之毒": "Mộng Thổ chi độc"
+    "梦土之毒": "Mộng Thổ chi độc",
+    "源质": "nguyên chất",
+    "飞升者": "phi thăng giả",
+    "铁签": "thiết thiêm",
+    "九色冰": "cửu sắc băng",
+    "仙简": "tiên giản",
+    "免征令": "Miễn Chinh lệnh"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
