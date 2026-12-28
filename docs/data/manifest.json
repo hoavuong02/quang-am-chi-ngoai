@@ -1,0 +1,70 @@
+{
+  "book_title_vi": "Quang Âm Chi Ngoại",
+  "book_title_zh": "光阴之外",
+  "author": "Nhĩ Căn",
+  "author_zh": "耳根",
+  "total_raw_chapters": 418,
+  "translated_count": 5,
+  "chapters": [
+    {
+      "sequence": 1,
+      "slug": "ch-942",
+      "qidian_chapter_number": 942,
+      "is_extra": false,
+      "title_vi": "Chương 942: Thánh Uy Điển Nghi",
+      "title_zh": "第九百三十九章 圣威典仪",
+      "paragraph_count": 123,
+      "word_count": 2655,
+      "reading_minutes": 12,
+      "file": "data/chapters/001_ch-942.json"
+    },
+    {
+      "sequence": 2,
+      "slug": "ch-943",
+      "qidian_chapter_number": 943,
+      "is_extra": false,
+      "title_vi": "Chương 943: Kinh Thiên Cự Biến!",
+      "title_zh": "第九百四十章 惊天剧变！",
+      "paragraph_count": 112,
+      "word_count": 2568,
+      "reading_minutes": 11,
+      "file": "data/chapters/002_ch-943.json"
+    },
+    {
+      "sequence": 3,
+      "slug": "ch-944",
+      "qidian_chapter_number": 944,
+      "is_extra": false,
+      "title_vi": "Chương 944: Còn Nữa Không?",
+      "title_zh": "第九百四十一章 还有吗？",
+      "paragraph_count": 115,
+      "word_count": 2797,
+      "reading_minutes": 12,
+      "file": "data/chapters/003_ch-944.json"
+    },
+    {
+      "sequence": 4,
+      "slug": "ch-945",
+      "qidian_chapter_number": 945,
+      "is_extra": false,
+      "title_vi": "Chương 945: Chiếu Tướng!",
+      "title_zh": "第九百四十二章 将！",
+      "paragraph_count": 103,
+      "word_count": 2504,
+      "reading_minutes": 11,
+      "file": "data/chapters/004_ch-945.json"
+    },
+    {
+      "sequence": 5,
+      "slug": "ch-946",
+      "qidian_chapter_number": 946,
+      "is_extra": false,
+      "title_vi": "Chương 946: Kiếm Trảm Thần Đàn",
+      "title_zh": "第九百四十三章 剑斩神坛",
+      "paragraph_count": 109,
+      "word_count": 2494,
+      "reading_minutes": 11,
+      "file": "data/chapters/005_ch-946.json"
+    }
+  ]
+}

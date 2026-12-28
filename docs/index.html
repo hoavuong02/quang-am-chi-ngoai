@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quang Âm Chi Ngoại — Nhĩ Căn</title>
+  <meta name="description" content="Đọc truyện Quang Âm Chi Ngoại (Nhĩ Căn) bản dịch tiếng Việt — giao diện tối giản, dễ đọc trên máy tính và điện thoại.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = JSON.parse(localStorage.getItem("qacn_reader_prefs_v1") || "{}");
+        if (saved.theme) document.documentElement.setAttribute("data-theme", saved.theme);
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button class="brand-btn" id="brandBtn" type="button" title="Mở mục lục truyện">
+          <span class="brand-seal" aria-hidden="true">光</span>
+          <span class="brand-text">
+            <span class="brand-title">Quang Âm Chi Ngoại</span>
+            <span class="brand-sub" id="topbarChapterLabel">Đang tải...</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="tocToggleBtn" type="button" aria-label="Danh sách chương" aria-expanded="false" aria-controls="tocDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="16" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <span class="btn-label">Mục lục</span>
+        </button>
+
+        <button class="icon-btn" id="settingsToggleBtn" type="button" aria-label="Cài đặt hiển thị" aria-expanded="false" aria-controls="settingsPanel">
+          <span class="aa-glyph" aria-hidden="true">Aa</span>
+          <span class="btn-label">Hiển thị</span>
+        </button>
+
+        <button class="icon-btn icon-only" id="quickThemeBtn" type="button" aria-label="Chuyển chế độ sáng tối" title="Chuyển sáng / tối (phím D)">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="4"></line>
+            <line x1="12" y1="20" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+            <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="4" y2="12"></line>
+            <line x1="20" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+            <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="reader-shell" id="readerMain">
+    <article class="chapter-article" aria-live="polite">
+      <header class="chapter-header">
+        <p class="book-byline">
+          <span>Quang Âm Chi Ngoại</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Nhĩ Căn</span>
+        </p>
+        <h1 class="chapter-title" id="chapterTitle">Đang tải chương...</h1>
+        <p class="chapter-meta" id="chapterMeta"></p>
+
+        <nav class="chapter-nav chapter-nav-top" aria-label="Điều hướng chương phía trên">
+          <button class="nav-btn" id="prevBtnTop" type="button" disabled>
+            <span aria-hidden="true">←</span>
+            <span class="nav-full">Chương trước</span><span class="nav-short">Trước</span>
+          </button>
+          <button class="nav-btn nav-btn-toc" id="tocBtnTop" type="button">
+            <span>Mục lục</span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <button class="nav-btn nav-btn-primary" id="nextBtnTop" type="button" disabled>
+            <span class="nav-full">Chương tiếp</span><span class="nav-short">Tiếp</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </nav>
+      </header>
+
+      <div class="chapter-body" id="chapterBody">
+        <p class="status-msg">Đang tải nội dung chương...</p>
+      </div>
+
+      <footer class="chapter-footer">
+        <nav class="chapter-nav chapter-nav-bottom" aria-label="Điều hướng chương phía dưới">
+          <button class="nav-btn" id="prevBtnBottom" type="button" disabled>
+            <span aria-hidden="true">←</span>
+            <span class="nav-full">Chương trước</span><span class="nav-short">Trước</span>
+          </button>
+          <button class="nav-btn nav-btn-toc" id="tocBtnBottom" type="button">
+            <span>Mục lục</span>
+          </button>
+          <button class="nav-btn nav-btn-primary" id="nextBtnBottom" type="button" disabled>
+            <span class="nav-full">Chương tiếp</span><span class="nav-short">Tiếp</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </nav>
+        <p class="shortcut-hint">Phím tắt: ← / → chuyển chương · M mở mục lục · S cài đặt · D sáng/tối</p>
+      </footer>
+    </article>
+  </main>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <aside class="drawer" id="tocDrawer" role="dialog" aria-modal="true" aria-labelledby="tocHeading" hidden>
+    <div class="drawer-header">
+      <div>
+        <h2 id="tocHeading">Danh sách chương</h2>
+        <p class="drawer-sub" id="tocCountLabel">Đang tải...</p>
+      </div>
+      <button class="close-btn" id="tocCloseBtn" type="button" aria-label="Đóng mục lục">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-tools">
+      <input
+        type="search"
+        id="tocSearchInput"
+        class="toc-search"
+        placeholder="Tìm số chương hoặc tên chương..."
+        autocomplete="off"
+      >
+      <button class="sort-btn" id="tocSortBtn" type="button" title="Đảo thứ tự danh sách">Cũ → Mới</button>
+    </div>
+
+    <ol class="toc-list" id="tocList"></ol>
+  </aside>
+
+  <section class="settings-panel" id="settingsPanel" role="dialog" aria-modal="true" aria-labelledby="settingsHeading" hidden>
+    <div class="settings-header">
+      <h2 id="settingsHeading">Cài đặt hiển thị</h2>
+      <button class="close-btn" id="settingsCloseBtn" type="button" aria-label="Đóng cài đặt">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="settings-body">
+      <div class="setting-group">
+        <span class="setting-label">Giao diện đọc</span>
+        <div class="theme-swatches" role="radiogroup" aria-label="Chọn giao diện màu nền">
+          <button class="swatch-btn" type="button" data-theme-pick="light" aria-pressed="false">
+            <span class="swatch-dot swatch-light" aria-hidden="true"></span>
+            <span>Sáng</span>
+          </button>
+          <button class="swatch-btn" type="button" data-theme-pick="sepia" aria-pressed="false">
+            <span class="swatch-dot swatch-sepia" aria-hidden="true"></span>
+            <span>Sách cũ</span>
+          </button>
+          <button class="swatch-btn" type="button" data-theme-pick="jade" aria-pressed="false">
+            <span class="swatch-dot swatch-jade" aria-hidden="true"></span>
+            <span>Ngọc nhạt</span>
+          </button>
+          <button class="swatch-btn" type="button" data-theme-pick="dark" aria-pressed="false">
+            <span class="swatch-dot swatch-dark" aria-hidden="true"></span>
+            <span>Tối</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label" for="fontSelect">Kiểu chữ</label>
+        <select class="setting-select" id="fontSelect">
+          <option value="source-serif">Source Serif 4 (Sách in)</option>
+          <option value="lora">Lora (Văn chương)</option>
+          <option value="merriweather">Merriweather (Đậm nét)</option>
+          <option value="be-vietnam">Be Vietnam Pro (Không chân)</option>
+          <option value="palatino">Palatino Linotype (Cổ điển)</option>
+        </select>
+      </div>
+
+      <div class="setting-group setting-row">
+        <span class="setting-label">Cỡ chữ</span>
+        <div class="stepper">
+          <button class="step-btn" id="fontDecBtn" type="button" aria-label="Giảm cỡ chữ">A−</button>
+          <output class="step-val" id="fontSizeVal">20px</output>
+          <button class="step-btn" id="fontIncBtn" type="button" aria-label="Tăng cỡ chữ">A+</button>
+        </div>
+      </div>
+
+      <div class="setting-group setting-row">
+        <span class="setting-label">Giãn dòng</span>
+        <div class="stepper">
+          <button class="step-btn" id="lhDecBtn" type="button" aria-label="Giảm giãn dòng">−</button>
+          <output class="step-val" id="lineHeightVal">1.85</output>
+          <button class="step-btn" id="lhIncBtn" type="button" aria-label="Tăng giãn dòng">+</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Độ rộng khung đọc</span>
+        <div class="segmented" role="radiogroup" aria-label="Độ rộng khung đọc">
+          <button class="seg-btn" type="button" data-width-pick="680">Hẹp</button>
+          <button class="seg-btn" type="button" data-width-pick="780">Vừa</button>
+          <button class="seg-btn" type="button" data-width-pick="920">Rộng</button>
+          <button class="seg-btn" type="button" data-width-pick="1200">Toàn màn</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Canh lề đoạn văn</span>
+        <div class="segmented" role="radiogroup" aria-label="Canh lề đoạn văn">
+          <button class="seg-btn" type="button" data-align-pick="left">Canh trái</button>
+          <button class="seg-btn" type="button" data-align-pick="justify">Canh đều</button>
+        </div>
+      </div>
+
+      <div class="settings-footer">
+        <button class="reset-btn" id="resetSettingsBtn" type="button">Khôi phục mặc định</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
