@@ -51,7 +51,8 @@ OCR_GHOST_PATTERNS = [
     (re.compile(r"\bHứa Trứ\b|\bHứa Tình\b|\bHứa Ý\b|\bHứa Thanh\b(?=.*许着)"), "OCR ghost name for 许青 ('Hứa Thanh')"),
     (re.compile(r"\bNhị Sinh\b"), "possible OCR ghost name for 二牛 ('Nhị Ngưu')"),
     (re.compile(r"\bNam Phượng Châu\b"), "OCR misread for 南凰洲 ('Nam Hoàng Châu')"),
-    (re.compile(r"\bBắc Minh Vương tộc\b"), "OCR misread for 北命王族 ('Bắc Mệnh Vương tộc')"),
+    (re.compile(r"\bBắc Minh Vương tộc\b|\bBản Mệnh Vương tộc\b"), "OCR misread for 北命王族 ('Bắc Mệnh Vương tộc')"),
+    (re.compile(r"\bMinh Đông\b"), "OCR ghost name for 玥冬 ('Nguyệt Đông')"),
     (re.compile(r"\bVương Lưu Trần\b|\bNgọc Lưu Tọa\b"), "OCR misread for 玉琉尘 ('Ngọc Lưu Trần')"),
     (re.compile(r"\bKim Điểu\b"), "OCR misread for 金乌 ('Kim Ô')"),
     (re.compile(r"\bTiểu Á Ba\b"), "OCR misread for 小哑巴 ('Tiểu Câm')"),
@@ -66,6 +67,7 @@ OCR_GHOST_PATTERNS = [
 GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "古神": ("望古神灵", "望古神族", "远古神灵"),
     "吞天皇": ("吞天皇都", "吞天皇宫"),
+    "离夏": ("距离夏仙",),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)
@@ -124,6 +126,10 @@ def lint(src_path: Path, dst_path: Path, glossary_path: Path | None) -> tuple[li
             f"Paragraph count mismatch: source={len(src_paras)} - merged_ocr_splits={merged_splits} "
             f"!= translated={len(dst_paras)}"
         )
+
+    # Reject duplicate chapter-title line repeated as translated p[0]
+    if dst_paras and dst_paras[0].strip() == dst["title_vi"].strip():
+        errors.append("p[0]: duplicate chapter title header should be omitted (increment merged_ocr_splits by 1)")
 
     # Check title + every paragraph for leftover CJK, Chinese punctuation, broken quotes, calques
     full_checks = [("title_vi", dst["title_vi"])] + [
