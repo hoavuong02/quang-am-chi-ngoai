@@ -48,11 +48,25 @@ CONVERT_CALQUES = [
 # Known OCR ghost names / misreads from piaotia.com scans that must NEVER appear in output
 OCR_GHOST_PATTERNS = [
     (re.compile(r"\bNinh Xương\b"), "OCR ghost name for 宁炎 ('Ninh Viêm')"),
-    (re.compile(r"\bHứa Trứ\b|\bHứa Thanh\b(?=.*许着)"), "OCR ghost name for 许青 ('Hứa Thanh')"),
+    (re.compile(r"\bHứa Trứ\b|\bHứa Tình\b|\bHứa Ý\b|\bHứa Thanh\b(?=.*许着)"), "OCR ghost name for 许青 ('Hứa Thanh')"),
     (re.compile(r"\bNhị Sinh\b"), "possible OCR ghost name for 二牛 ('Nhị Ngưu')"),
+    (re.compile(r"\bNam Phượng Châu\b"), "OCR misread for 南凰洲 ('Nam Hoàng Châu')"),
+    (re.compile(r"\bBắc Minh Vương tộc\b"), "OCR misread for 北命王族 ('Bắc Mệnh Vương tộc')"),
+    (re.compile(r"\bVương Lưu Trần\b|\bNgọc Lưu Tọa\b"), "OCR misread for 玉琉尘 ('Ngọc Lưu Trần')"),
+    (re.compile(r"\bKim Điểu\b"), "OCR misread for 金乌 ('Kim Ô')"),
+    (re.compile(r"\bTiểu Á Ba\b"), "OCR misread for 小哑巴 ('Tiểu Câm')"),
     (re.compile(r"\bLão đại giám\b|\blão đại giám\b"), "OCR misread for 老太监 ('lão thái giám')"),
     (re.compile(r"\bThần Hiển\b"), "OCR misread for 神灵 ('Thần Linh')"),
+    (re.compile(r"\bthân khuếch\b", re.I), "Hán-Việt misread of 魂崩身溃 (use 'hồn băng thân hội' / 'hồn tan xác nát')"),
+    (re.compile(r"\(\)"), "stray empty-paren OCR/ad artifact '()'"),
+    (re.compile(r"nhấn vào trang tiếp|bấm trang tiếp|chương này chưa kết thúc|đọc tiếp nội dung đặc sắc", re.I), "leaked scraper pagination marker"),
 ]
+
+# Compounds in Chinese source that legitimately contain a shorter glossary key without referring to it
+GLOSSARY_SUBSTRING_EXCLUSIONS = {
+    "古神": ("望古神灵", "望古神族", "远古神灵"),
+    "吞天皇": ("吞天皇都", "吞天皇宫"),
+}
 
 # Soft style warnings (capitalization drift & consecutive filler openers)
 STYLE_WARN_PATTERNS = [
@@ -183,6 +197,14 @@ def lint(src_path: Path, dst_path: Path, glossary_path: Path | None) -> tuple[li
                 # Avoid false alarms when zh only appears inside a longer already-matched compound term
                 if any(zh in longer and longer in src_blob for longer in checked_zh):
                     continue
+                # Avoid false alarms from unrelated compounds containing zh as a substring
+                excl = GLOSSARY_SUBSTRING_EXCLUSIONS.get(zh, ())
+                if excl:
+                    cleaned_blob = src_blob
+                    for ex in excl:
+                        cleaned_blob = cleaned_blob.replace(ex, "")
+                    if zh not in cleaned_blob:
+                        continue
                 checked_zh.add(zh)
                 if vi.lower() not in dst_blob_l:
                     warnings.append(f"Glossary term {zh!r} -> {vi!r} not found in translation")

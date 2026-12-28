@@ -57,10 +57,12 @@ Kết hợp **độ chuẩn xác & hệ thống thuật ngữ quen thuộc** c�
 - Không giải thích chú thích dài dòng trong ngoặc đơn giữa lời thoại (trừ khi nguyên tác có ngoặc đơn).
 
 ## 5. Quy tắc viết hoa, lượng từ & dấu câu
+- **Tiêu đề chương (`title_vi`):** Luôn dùng **Title Case** (viết hoa chữ cái đầu mỗi tiếng sau `Chương <N>:`), ví dụ: `Chương 1004: Người Bí Ẩn Trong Cơ Thể Tuế Khư` (không dùng sentence case như `Người bí ẩn trong cơ thể Tuế Khư`).
 - **Viết hoa danh từ ghép Hán-Việt (bắt buộc thống nhất):**
   - Tên riêng + danh từ chung chỉ địa danh / công trình / tông tộc / pháp bảo → **viết thường danh từ chung đi sau**: `Vọng Cổ đại lục`, `Hoàng Đô đại vực`, `Cổ Hoàng tinh`, `Thiên đàn`, `Thượng Linh phủ`, `Tạo Vật phủ`, `Tử Huyền Thượng Thanh đăng`, `Thái Sơ Ly U trụ`, `Xích Mẫu thần điện`, `Thôn Thiên tộc`, `Quỷ Đế sơn`, `Vạn Trúc lâm`.
   - Khái niệm tu luyện phổ thông → **viết thường**: `khí vận`, `thần hỏa`, `dị chất`, `tiên thuật`, `thần quyền`, `hiến luật`, `quyền bính`.
-  - Danh hiệu / cảnh giới / pháp bảo mang tên riêng trọn cụm → **viết hoa**: `Đại Đế`, `Nhân Hoàng`, `Thần Linh`, `Cổ Tiên`, `Thự Quang Chi Dương`, `Mệnh Hỏa`, `Đế Kiếm`.
+  - Danh hiệu / cảnh giới / thần vị / vương tộc / pháp bảo mang tên riêng trọn cụm → **viết hoa toàn bộ danh hiệu**: `Đại Đế`, `Nhân Hoàng`, `Thần Linh`, `Cổ Tiên`, `Hạ Tiên`, `Thượng Thần` (`Nguyệt Viêm Thượng Thần`, `Tinh Viêm Thượng Thần`), `Chi Thần` (`Phần Hỏa Chi Thần`, `Tư Mệnh Chi Thần`, `Vô Hà Chi Thần`), `Thi Thần`, `Nhân Thần`, `Tử Thanh Thượng Hoàng`, `Bắc Mệnh Vương tộc`, `Thần Hà Long`, `Thự Quang Chi Dương`, `Mệnh Hỏa`, `Đế Kiếm`.
+  - Danh từ thông dụng đi kèm danh hiệu hoàng gia (`truyền quốc ngọc tỷ`, `chiến kỳ Nhân tộc`, `chiến cổ Nhân tộc`) → **viết thường** trừ khi là tên riêng độc nhất của bảo vật.
 - **Lượng từ tiếng Việt chuẩn tiên hiệp:** `ngọn` cho đèn/đăng (`ngọn Tử Huyền Thượng Thanh đăng`, không dùng `chiếc đèn`); `tòa` cho tế đàn/tháp/đỉnh/cung điện; `thanh` cho kiếm/đao; `cỗ` cho đế thi/quan tài; `luồng` cho khí tức/uy áp; `đạo` cho kiếm khí/lôi đình.
 - **Dấu ngoặc & chấm lửng:** Lời thoại và độc thoại nội tâm dùng ngoặc kép cong `“...”`. Dấu chấm lửng thống nhất `...` (không trộn `……` hay `·····`).
 - **Kiểm soát mật độ dấu chấm than (`!`):** Bản nguồn OCR thường gõ tràn lan `!` (`70–100+` dấu/chương). Khi dịch, **chuyển toàn bộ câu trần thuật thường về dấu `.`**, chỉ giữ `!` ở tiếng quát, đòn đánh bùng nổ, cú ngoặt 1 dòng kịch tính — giữ mật độ mục tiêu khoảng **0.15–0.35 dấu `!` mỗi đoạn** (không giữ nguyên 80+ dấu gây chói mắt, nhưng cũng không xóa sạch về 0 khi cảnh đang cao trào).
