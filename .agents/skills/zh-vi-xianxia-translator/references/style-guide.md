@@ -22,7 +22,8 @@ Kết hợp **độ chuẩn xác & hệ thống thuật ngữ quen thuộc** c�
 |---|---|---|
 | Hứa Thanh / nam tu sĩ bình thường (`他`) | **`hắn`** | Tuyệt đối không dùng `anh ấy`, `cậu ấy`. |
 | Nữ nhân vật (`她`: Linh Nhi, Tử Huyền, Nữ Đế, Linh Hoàng, Nhị sư tỷ) | **`nàng`** | Không dùng `cô ấy`. Với Nữ Đế/Thần linh nữ có thể dùng `nàng` hoặc `bà/Ngài` tùy sắc thái uy nghiêm. |
-| Thần linh cổ đại, Tàn Diện, Cổ Linh Hoàng, tồn tại tối cao (`祂`) | **`Ngài`** (chính diện/tôn kính) hoặc **`nó` / `tồn tại ấy`** (quỷ dị/thù địch) | Không dịch cứng `hắn` cho mọi chữ `祂` khi văn cảnh nhấn mạnh vị cách siêu nhiên. |
+| Thần linh cổ đại, Tàn Diện, Cổ Linh Hoàng, Nhân Tổ (`祂`) | **`Ngài`** (viết hoa) hoặc **`nó` / `tồn tại ấy`** (quỷ dị/thù địch) | Chỉ viết hoa `Ngài` khi nguyên tác dùng chữ `祂` mang vị cách thần linh tối cao. |
+| Đế vương / Hoàng thất tôn quý (Nhân Hoàng, Nữ Đế, Hoàng hậu) | **`ngài`** (viết thường) hoặc **`hắn`/`nàng`** (theo góc nhìn đối lập) | Thống nhất viết thường `ngài` trong lời kể trung tính về Nhân Hoàng để tách biệt với `Ngài` (`祂`) của Thần Linh. |
 | Lão giả đáng kính (Thất Gia, Viêm Huyền Tử) | **`lão` / `ông`** | `lão` mang đúng sắc thái tiên hiệp cổ điển. |
 | Con thú/linh sủng/pháp bảo có linh tính (Tiểu Ảnh, Nê Hồ Ly) | **`nó`** | Có thể gọi tên riêng `Tiểu Ảnh`, `Nê Hồ Ly`. |
 
@@ -55,7 +56,12 @@ Kết hợp **độ chuẩn xác & hệ thống thuật ngữ quen thuộc** c�
 - Không hiện đại hóa ngữ điệu tiên hiệp (cấm `ok`, `chốt đơn`, `cực phẩm`, `đỉnh cao`, `cảm giác như kiểu`, `một cách đầy ấn tượng`).
 - Không giải thích chú thích dài dòng trong ngoặc đơn giữa lời thoại (trừ khi nguyên tác có ngoặc đơn).
 
-## 5. Dấu câu & định dạng
-- Lời thoại và độc thoại nội tâm dùng ngoặc kép cong `“...”`.
-- Dấu chấm lửng dùng `...` thống nhất (không trộn `·····` hay `……` với `...` trong cùng bản dịch).
-- Giữ nguyên câu cảm thán `!` có chừng mực (bản nguồn hay gõ dư `!` do OCR; chỉ giữ `!` ở câu thật sự có lực hô hào, kinh ngạc hoặc đòn đánh bùng nổ — các câu trần thuật bình thường chuyển về dấu `.` cho mượt mắt như TruyenNova).
+## 5. Quy tắc viết hoa, lượng từ & dấu câu
+- **Viết hoa danh từ ghép Hán-Việt (bắt buộc thống nhất):**
+  - Tên riêng + danh từ chung chỉ địa danh / công trình / tông tộc / pháp bảo → **viết thường danh từ chung đi sau**: `Vọng Cổ đại lục`, `Hoàng Đô đại vực`, `Cổ Hoàng tinh`, `Thiên đàn`, `Thượng Linh phủ`, `Tạo Vật phủ`, `Tử Huyền Thượng Thanh đăng`, `Thái Sơ Ly U trụ`, `Xích Mẫu thần điện`, `Thôn Thiên tộc`, `Quỷ Đế sơn`, `Vạn Trúc lâm`.
+  - Khái niệm tu luyện phổ thông → **viết thường**: `khí vận`, `thần hỏa`, `dị chất`, `tiên thuật`, `thần quyền`, `hiến luật`, `quyền bính`.
+  - Danh hiệu / cảnh giới / pháp bảo mang tên riêng trọn cụm → **viết hoa**: `Đại Đế`, `Nhân Hoàng`, `Thần Linh`, `Cổ Tiên`, `Thự Quang Chi Dương`, `Mệnh Hỏa`, `Đế Kiếm`.
+- **Lượng từ tiếng Việt chuẩn tiên hiệp:** `ngọn` cho đèn/đăng (`ngọn Tử Huyền Thượng Thanh đăng`, không dùng `chiếc đèn`); `tòa` cho tế đàn/tháp/đỉnh/cung điện; `thanh` cho kiếm/đao; `cỗ` cho đế thi/quan tài; `luồng` cho khí tức/uy áp; `đạo` cho kiếm khí/lôi đình.
+- **Dấu ngoặc & chấm lửng:** Lời thoại và độc thoại nội tâm dùng ngoặc kép cong `“...”`. Dấu chấm lửng thống nhất `...` (không trộn `……` hay `·····`).
+- **Kiểm soát mật độ dấu chấm than (`!`):** Bản nguồn OCR thường gõ tràn lan `!` (`70–100+` dấu/chương). Khi dịch, **chuyển toàn bộ câu trần thuật thường về dấu `.`**, chỉ giữ `!` ở tiếng quát, đòn đánh bùng nổ, cú ngoặt 1 dòng kịch tính — giữ mật độ mục tiêu khoảng **0.15–0.35 dấu `!` mỗi đoạn** (không giữ nguyên 80+ dấu gây chói mắt, nhưng cũng không xóa sạch về 0 khi cảnh đang cao trào).
+- **Tránh mở đầu mòn `Giờ phút này`:** Ưu tiên luân phiên `Lúc này`, `Khoảnh khắc ấy`, `Ngay lúc ấy`, `Trong chớp mắt`, hoặc lược bỏ khi mạch câu đã tự rõ thời điểm.

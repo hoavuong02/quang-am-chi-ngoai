@@ -34,8 +34,11 @@ Read these before translating your first chapter in a session:
 2. If translating sequentially, skim the last 3 paragraphs of the **previous translated chapter** to preserve scene continuity, speaker pronouns, and tension.
 3. Scan the source chapter against `references/glossary.json`:
    - Lock every matching glossary term to its exact canonical Vietnamese form.
-   - If a **new recurring proper noun** appears (person, sect, technique, realm, place) that is not yet in `glossary.json`, choose a standard Hán-Việt rendering and append it to `glossary.json` immediately so all subsequent chapters stay consistent.
-   - Note any upstream source OCR typos (e.g., `颤料` → `颤抖`, `哪` vs `那`, `许着` → `许青`, `陈ii牛` → `陈二牛`, broken `[` / `]` quotes) and translate the intended meaning cleanly without preserving typos.
+   - **Single-chapter mode:** If a new recurring proper noun appears that is not yet in `glossary.json`, choose a standard Hán-Việt rendering (following the capitalization rules in `style-guide.md`) and append it to `glossary.json` immediately.
+   - **Parallel multi-agent batch mode:** Do **NOT** edit `glossary.json` directly inside parallel workers (avoids write races). Instead, the coordinator locks any shared batch terms upfront, each worker records newly coined recurring terms in `"new_glossary_terms"`, and the coordinator merges & cross-lints all chapters once the batch finishes.
+   - **OCR Ghost-Name & Character-Confusion Watchlist:** Upstream `piaotia.com` scans contain recurring OCR misreads. **NEVER** invent a new character name that differs by one visually similar Hanzi from an active character in the scene. Known corpus OCR typos to silently normalize:
+     - Character names: `宁昌` → `宁炎` (Ninh Viêm), `许着` / `许清` → `许青` (Hứa Thanh), `陈ii牛` / `二生` → `陈二牛` / `二牛` (Trần Nhị Ngưu)
+     - High-frequency words: `苌` → `长` (278× in corpus), `自已` → `自己`, `苍育` → `苍穹`, `毕竞` → `毕竟`, `脆幽` → `诡幽`, `老大监` → `老太监`, `神显` → `神灵`, `基至` → `甚至`, `刹哪` → `刹那`, `颤料` → `颤抖`, `予头` → `矛头`, `联` → `朕`, `哪` vs `那`, broken `[` / `]` quotes.
 
 ### Step 2: Faithful Literary Draft (Paragraph Alignment)
 Translate **every paragraph** in `paragraphs` in exact order (`len(vi_paragraphs) == len(zh_paragraphs) - merged_ocr_splits`).

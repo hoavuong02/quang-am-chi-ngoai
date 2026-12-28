@@ -4,7 +4,7 @@
   "author": "Nhĩ Căn",
   "author_zh": "耳根",
   "total_raw_chapters": 418,
-  "translated_count": 5,
+  "translated_count": 10,
   "chapters": [
     {
       "sequence": 1,
@@ -65,6 +65,66 @@
       "word_count": 2494,
       "reading_minutes": 11,
       "file": "data/chapters/005_ch-946.json"
+    },
+    {
+      "sequence": 6,
+      "slug": "ch-947",
+      "qidian_chapter_number": 947,
+      "is_extra": false,
+      "title_vi": "Chương 947: Hỏa Trung Thủ Đăng",
+      "title_zh": "第九百四十四章 火中取灯",
+      "paragraph_count": 117,
+      "word_count": 2581,
+      "reading_minutes": 11,
+      "file": "data/chapters/006_ch-947.json"
+    },
+    {
+      "sequence": 7,
+      "slug": "ch-948",
+      "qidian_chapter_number": 948,
+      "is_extra": false,
+      "title_vi": "Chương 948: Bước Thứ Nhất Hoàn Thành",
+      "title_zh": "第九百四十五章 第一步完成",
+      "paragraph_count": 106,
+      "word_count": 2457,
+      "reading_minutes": 11,
+      "file": "data/chapters/007_ch-948.json"
+    },
+    {
+      "sequence": 8,
+      "slug": "ch-949",
+      "qidian_chapter_number": 949,
+      "is_extra": false,
+      "title_vi": "Chương 949: Thôn Thiên Tứ Tôn",
+      "title_zh": "第九百四十六章 吞天四尊",
+      "paragraph_count": 68,
+      "word_count": 1712,
+      "reading_minutes": 8,
+      "file": "data/chapters/008_ch-949.json"
+    },
+    {
+      "sequence": 9,
+      "slug": "ch-950",
+      "qidian_chapter_number": 950,
+      "is_extra": false,
+      "title_vi": "Chương 950: Gia Trưởng",
+      "title_zh": "第九百四十七章 家长",
+      "paragraph_count": 170,
+      "word_count": 3938,
+      "reading_minutes": 17,
+      "file": "data/chapters/009_ch-950.json"
+    },
+    {
+      "sequence": 10,
+      "slug": "ch-951",
+      "qidian_chapter_number": 951,
+      "is_extra": false,
+      "title_vi": "Chương 951: Ngã Hoa Khai Hậu Bách Hoa Sát",
+      "title_zh": "第九百四十八章 我花开后百花杀",
+      "paragraph_count": 120,
+      "word_count": 2742,
+      "reading_minutes": 12,
+      "file": "data/chapters/010_ch-951.json"
     }
   ]
 }

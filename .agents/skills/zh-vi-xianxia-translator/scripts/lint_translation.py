@@ -45,6 +45,26 @@ CONVERT_CALQUES = [
     (re.compile(r"\b(?:đươmg|khômg|khônh)\b", re.I), "Vietnamese typo"),
 ]
 
+# Known OCR ghost names / misreads from piaotia.com scans that must NEVER appear in output
+OCR_GHOST_PATTERNS = [
+    (re.compile(r"\bNinh Xương\b"), "OCR ghost name for 宁炎 ('Ninh Viêm')"),
+    (re.compile(r"\bHứa Trứ\b|\bHứa Thanh\b(?=.*许着)"), "OCR ghost name for 许青 ('Hứa Thanh')"),
+    (re.compile(r"\bNhị Sinh\b"), "possible OCR ghost name for 二牛 ('Nhị Ngưu')"),
+    (re.compile(r"\bLão đại giám\b|\blão đại giám\b"), "OCR misread for 老太监 ('lão thái giám')"),
+    (re.compile(r"\bThần Hiển\b"), "OCR misread for 神灵 ('Thần Linh')"),
+]
+
+# Soft style warnings (capitalization drift & consecutive filler openers)
+STYLE_WARN_PATTERNS = [
+    (re.compile(r"\b(?:Thượng Linh Phủ|Tạo Vật Phủ|Thiên Đàn|Cổ Hoàng Tinh)\b"), "generic suffix should be lowercase (phủ/đàn/tinh)"),
+    (re.compile(r"\bThần Hỏa\b"), "prefer lowercase 'thần hỏa' for consistency with glossary"),
+]
+
+TEMPORAL_OPENER_RE = re.compile(
+    r"^(Giờ phút này|Khoảnh khắc này|Khoảnh khắc ấy|Ngay lúc này|Ngay lúc ấy|Lúc này|Cùng lúc đó|Trong chớp mắt|Trong nháy mắt)\b",
+    re.I,
+)
+
 # High-signal proper nouns to enforce strictly whenever present in source text
 STRICT_GLOSSARY_SECTIONS = ("characters", "locations_and_realms", "factions_and_races")
 
@@ -115,6 +135,32 @@ def lint(src_path: Path, dst_path: Path, glossary_path: Path | None) -> tuple[li
             m = rx.search(text)
             if m:
                 errors.append(f"{loc}: {desc}: matched {m.group(0)!r}")
+        for rx, desc in OCR_GHOST_PATTERNS:
+            m = rx.search(text)
+            if m:
+                errors.append(f"{loc}: {desc}: matched {m.group(0)!r}")
+        for rx, desc in STYLE_WARN_PATTERNS:
+            m = rx.search(text)
+            if m:
+                warnings.append(f"{loc}: {desc}: matched {m.group(0)!r}")
+
+    # Consecutive identical temporal-opener check
+    prev_opener: str | None = None
+    for i, p in enumerate(dst_paras):
+        m = TEMPORAL_OPENER_RE.match(p)
+        cur = m.group(1).lower() if m else None
+        if cur and cur == prev_opener:
+            warnings.append(f"p[{i}]: repeated temporal opener {cur!r} in consecutive paragraphs")
+        prev_opener = cur
+
+    # OCR exclamation-mark spam check
+    raw_exclam = src["content"].count("!") + src["content"].count("！")
+    vi_exclam = dst["content"].count("!")
+    if dst_paras and raw_exclam >= 40 and (vi_exclam / len(dst_paras)) > 0.55:
+        warnings.append(
+            f"High exclamation density ({vi_exclam}/{len(dst_paras)} = {vi_exclam / len(dst_paras):.2f}/para; "
+            f"raw={raw_exclam}) — trim routine narrative '!' to '.'"
+        )
 
     # Ratio sanity check (Vietnamese words/chars vs Chinese chars — catches accidental omission)
     if len(dst_paras) == len(src_paras):

@@ -59,7 +59,12 @@
     "镇炎王": "Trấn Viêm Vương",
     "镇苍王": "Trấn Thương Vương",
     "圣天": "Thánh Thiên",
-    "道世": "Đạo Thế"
+    "道世": "Đạo Thế",
+    "吞天皇": "Thôn Thiên Hoàng",
+    "大司权": "Đại Tư Quyền",
+    "李自化": "Lý Tự Hóa",
+    "紫青太子": "Tử Thanh thái tử",
+    "日月星神": "Nhật Nguyệt Tinh Thần"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -107,7 +112,10 @@
     "仙术殿": "Tiên Thuật điện",
     "圣地": "Thánh địa",
     "原始母星": "Nguyên Thủy Mẫu tinh",
-    "皇家地牢": "Hoàng gia địa lao"
+    "皇家地牢": "Hoàng gia địa lao",
+    "吞天大域": "Thôn Thiên đại vực",
+    "太初离幽柱": "Thái Sơ Ly U trụ",
+    "上灵府": "Thượng Linh phủ"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -132,7 +140,10 @@
     "金乌": "Kim Ô",
     "烛照": "Chúc Chiếu",
     "异仙流": "Dị Tiên lưu",
-    "冥蜚": "Minh Phỉ"
+    "冥蜚": "Minh Phỉ",
+    "吞天族": "Thôn Thiên tộc",
+    "赤母神殿": "Xích Mẫu thần điện",
+    "造物府": "Tạo Vật phủ"
   },
   "cultivation_and_concepts": {
     "凝气": "Ngưng Khí",
@@ -190,7 +201,13 @@
     "墟土": "Khư Thổ",
     "帝剑": "Đế Kiếm",
     "帝魂": "Đế Hồn",
-    "魂丝": "hồn ti"
+    "魂丝": "hồn ti",
+    "诡幽化": "Quỷ U hóa",
+    "神藤": "Thần Đằng",
+    "星空之种": "Tinh Không chi chủng",
+    "曙光之阳": "Thự Quang Chi Dương",
+    "神火": "thần hỏa",
+    "母后": "Mẫu hậu"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên."
