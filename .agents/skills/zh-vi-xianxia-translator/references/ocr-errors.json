@@ -1,7 +1,7 @@
 {
   "meta": {
     "purpose": "Bảng quy tắc phát hiện lỗi OCR trong chapters/*.json. Chỉ để phát hiện, không để tự động thay thế.",
-    "used_by": "claude/scripts/ocr_scan.py",
+    "used_by": ".agents/skills/zh-vi-xianxia-translator/scripts/ocr_scan.py",
     "status": {
       "confirmed": "Chắc là lỗi. Đã đọc ngữ cảnh mọi ca với quy tắc có ít ca khớp; quy tắc nhiều ca (word-chang, num-two, name-erniu-glyph, word-shihai, word-jinsheng, word-cangqiong) chỉ đọc mẫu.",
       "review": "Đáng ngờ nhưng có thể đúng. Người đọc phải quyết định từng ca.",
@@ -12,7 +12,7 @@
   "rules": [
     {"id": "name-ningyan-1", "cat": "name", "pattern": "宁昌", "fix": "宁炎", "status": "confirmed", "origin": "skill"},
     {"id": "name-ningyan-2", "cat": "name", "pattern": "宇炎", "fix": "宁炎", "status": "confirmed", "origin": "skill"},
-    {"id": "name-xuqing", "cat": "name", "pattern": "许(?:清(?!楚|晰|明|冷|理|醒)|情者|意(?=凝神|皱起)|着(?=脚步))", "fix": "许青", "status": "confirmed", "origin": "skill", "note": "Siết lại so với skill: 许着/许意/许情 chỉ là lỗi trong đúng các ngữ cảnh này."},
+    {"id": "name-xuqing", "cat": "name", "pattern": "许(?:清(?!楚|晰|明|冷|理|醒)|情者|意(?=凝神|皱起)|着(?=脚步))", "fix": "许青", "status": "confirmed", "origin": "skill", "note": "Siết lại điều kiện ngữ cảnh: 许着/许意/许情 chỉ là lỗi trong đúng các ngữ cảnh này."},
     {"id": "name-erniu-glyph", "cat": "name", "pattern": "(?:II|ii|Ⅱ)牛", "fix": "二牛", "status": "confirmed", "origin": "skill"},
     {"id": "name-erniu-sheng", "cat": "name", "pattern": "二生(?=心有余悸)", "fix": "二牛", "status": "confirmed", "origin": "skill"},
     {"id": "name-yuliuchen", "cat": "name", "pattern": "王琉尘|玉琉坐", "fix": "玉琉尘", "status": "confirmed", "origin": "skill"},
@@ -46,7 +46,7 @@
     {"id": "term-shuguang", "cat": "term", "pattern": "曙光的阳", "fix": "曙光之阳", "status": "confirmed", "origin": "new", "note": "Cùng một pháp bảo, 之 bị thay bằng 的."},
     {"id": "term-tianlai", "cat": "term", "pattern": "天籁映月", "fix": "天籁迎月", "status": "review", "origin": "new", "note": "Lặp 2 lần trong một chương; có thể do tác giả."},
 
-    {"id": "pron-zhen", "cat": "pronoun", "pattern": "(?:(?<=^)|(?<=“))联(?=[，今送虽])|联(?=并无太多|一人担|之做法|之疆士|管。|是尊敬|的眼中)", "fix": "朕", "status": "confirmed", "origin": "skill", "note": "Skill chỉ ghi 联→朕 không kèm điều kiện; phần lớn 联 trong corpus là 联系, 联合, 关联."},
+    {"id": "pron-zhen", "cat": "pronoun", "pattern": "(?:(?<=^)|(?<=“))联(?=[，今送虽])|联(?=并无太多|一人担|之做法|之疆士|管。|是尊敬|的眼中)", "fix": "朕", "status": "confirmed", "origin": "skill", "note": "Phần lớn 联 trong corpus là 联系, 联合, 关联; chỉ sửa đúng ngữ cảnh tự xưng đế vương."},
     {"id": "pron-ta-pao", "cat": "pronoun", "pattern": "(?:(?<=^)|(?<=，))袍(?=们|的走来|没有离去|融入|来此|，正是)", "fix": "祂", "status": "confirmed", "origin": "skill", "note": "Đa số 袍 trong corpus là áo bào thật."},
     {"id": "pron-ta-shi", "cat": "pronoun", "pattern": "施(?=和人皇)", "fix": "祂", "status": "confirmed", "origin": "skill"},
     {"id": "pron-ta-xiu", "cat": "pronoun", "pattern": "袖(?=的心底|在神灵也|不是第一次|需要请|迟疑)", "fix": "祂", "status": "confirmed", "origin": "skill"},

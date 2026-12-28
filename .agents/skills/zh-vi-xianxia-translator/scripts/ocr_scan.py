@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Quét lỗi OCR trong chapters/*.json theo claude/data/ocr-errors.json.
+"""Quét lỗi OCR trong chapters/*.json theo references/ocr-errors.json.
 
 Chỉ đọc và báo cáo, không sửa file nguồn.
 
-    python3 claude/scripts/ocr_scan.py                     # tổng hợp ra màn hình
-    python3 claude/scripts/ocr_scan.py --from 101 --to 130 # một khoảng seq
-    python3 claude/scripts/ocr_scan.py --md claude/docs/ocr-report.md
+    python3 .agents/skills/zh-vi-xianxia-translator/scripts/ocr_scan.py
+    python3 .agents/skills/zh-vi-xianxia-translator/scripts/ocr_scan.py --from 101 --to 130
+    python3 .agents/skills/zh-vi-xianxia-translator/scripts/ocr_scan.py --md ocr-report.md
 """
 from __future__ import annotations
 
@@ -16,8 +16,9 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-RULES = ROOT / "claude" / "data" / "ocr-errors.json"
+SKILL_DIR = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[4]
+RULES = SKILL_DIR / "references" / "ocr-errors.json"
 CONTEXT = 8        # số chữ lấy mỗi bên
 LIST_LIMIT = 12    # quá số này thì chỉ liệt kê số lần theo chương
 
@@ -41,9 +42,10 @@ def scan_paragraphs(paragraphs: list[str], rules: list[dict]) -> list[tuple[str,
     return hits
 
 
-def scan(lo: int, hi: int, rules: list[dict]) -> dict[str, list[tuple[str, int, str]]]:
+def scan(lo: int, hi: int, rules: list[dict], chapters_dir: Path | None = None) -> dict[str, list[tuple[str, int, str]]]:
     found = defaultdict(list)
-    for f in sorted((ROOT / "chapters").glob("*.json")):
+    cdir = chapters_dir or (ROOT / "chapters")
+    for f in sorted(cdir.glob("*.json")):
         seq = f.name[:3]
         if not lo <= int(seq) <= hi:
             continue
@@ -57,8 +59,8 @@ def to_markdown(found: dict, rules: list[dict], lo: int, hi: int) -> str:
     out = [
         "# Báo cáo quét OCR",
         "",
-        f"Phạm vi: seq {lo:03d}–{hi:03d}. Tổng: {total} ca. File này do `claude/scripts/ocr_scan.py` sinh ra; "
-        "sửa quy tắc trong `claude/data/ocr-errors.json` rồi chạy lại, đừng sửa tay.",
+        f"Phạm vi: seq {lo:03d}–{hi:03d}. Tổng: {total} ca. File này do `ocr_scan.py` sinh ra; "
+        "sửa quy tắc trong `references/ocr-errors.json` rồi chạy lại, đừng sửa tay.",
         "",
         "Vị trí ghi dạng `seq#đoạn`, đoạn đếm từ 0 theo `paragraphs` của file raw.",
     ]

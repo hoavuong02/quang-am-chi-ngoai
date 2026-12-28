@@ -23,9 +23,10 @@ AI slop, missing paragraphs, or terminology drift.
 ## Required Reference Files (Load On-Demand)
 
 Read these before translating your first chapter in a session:
-1. [Style Guide & Xưng Hô Matrix](./references/style-guide.md) — Nhĩ Căn pacing, Hán-Việt density, pronoun rules (`hắn`, `nàng`, `Ngài`, `ta–ngươi`), and banned convert/AI-slop patterns.
+1. [Style Guide & Xưng Hô Matrix](./references/style-guide.md) — Nhĩ Căn pacing, Hán-Việt density, pronoun rules (`hắn`, `nàng`, `Ngài`, `ta–ngươi`, disguise POV rules), and banned convert/AI-slop patterns.
 2. [Canonical Glossary](./references/glossary.json) — Authoritative Vietnamese renderings for characters, realms, locations, factions, artifacts, and idioms across chapters 942–1357 + extras.
-3. [Parallel Few-Shot Examples](./references/parallel-examples.md) — Real source → bad convert → publication-grade Vietnamese comparisons.
+3. [OCR Error Rules](./references/ocr-errors.json) — Machine-readable regex watchlist of confirmed OCR typos, context-gated rules (`联`, `袍`/`施`/`袖`, `许意`/`许着`), review items, and legit false-positive exclusions.
+4. [Parallel Few-Shot Examples](./references/parallel-examples.md) — Real source → bad convert → publication-grade Vietnamese comparisons.
 
 ## Agent Translation Workflow (Per Chapter)
 
@@ -36,14 +37,18 @@ Read these before translating your first chapter in a session:
    - Lock every matching glossary term to its exact canonical Vietnamese form.
    - **Single-chapter mode:** If a new recurring proper noun appears that is not yet in `glossary.json`, choose a standard Hán-Việt rendering (following the capitalization rules in `style-guide.md`) and append it to `glossary.json` immediately.
    - **Parallel multi-agent batch mode:** Do **NOT** edit `glossary.json` directly inside parallel workers (avoids write races). Instead, the coordinator locks any shared batch terms upfront, each worker records newly coined recurring terms in `"new_glossary_terms"`, and the coordinator merges & cross-lints all chapters once the batch finishes.
-   - **OCR Ghost-Name & Character-Confusion Watchlist:** Upstream `piaotia.com` scans contain recurring OCR misreads.
-     - **CRITICAL BOUNDARY RULE (Anti-Overcorrection):** Only normalize a character/word as an OCR typo when it clearly makes NO lexical or lore sense in context (e.g., `宁昌` when Thập Nhất hoàng tử speaks as `宁炎`, or broken glyphs like `苌`, `自已`, `苍育`, `II牛`). **NEVER** "correct" a recurring or domain-plausible xianxia proper noun from *Quang Âm Chi Ngoại* into a more generic xianxia cliché (e.g., `夏仙` = **Hạ Tiên** is canonical — NEVER change to `Chân Tiên`; `神灵试体` = **Thần Linh thí thể** is canonical — NEVER change to `thi thể Thần Linh`).
-     - Known corpus OCR typos to silently normalize:
-       - Character & place names: `宁昌` / `宇炎` → `宁炎` (Ninh Viêm), `许着` / `许清` / `许情` / `许意` → `许青` (Hứa Thanh), `陈ii牛` / `II牛` / `二生` → `陈二牛` / `二牛` (Trần Nhị Ngưu), `王琉尘` / `玉琉坐` → `玉琉尘` (Ngọc Lưu Trần), `风临涛` → `风林涛` (Phong Lâm Đào), `明冬` → `玥冬` (Nguyệt Đông), `小亚巴` → `小哑巴` (Tiểu Câm), `热剑大帝` / `热剑宫` → `执剑大帝` / `执剑宫`, `七血曈` → `七血瞳` (Thất Huyết Đồng), `金鸟` → `金乌` (Kim Ô), `望克` → `望古` (Vọng Cổ), `南凤洲` / `喃凤洲` → `南凰洲` (Nam Hoàng Châu), `北冥王族` / `本命王族` → `北命王族` (Bắc Mệnh Vương tộc), `海熬族` → `海鳌族` (Hải Ngao tộc)
-       - Pronouns & numerals: `袍` / `施` / `袖` (when referring to gods) → `祂` (`Ngài`), `伱` → `你` (`ngươi`), `II` / `Ⅱ` (U+2161) / `ii` (in `第II位`, `II面`, `II尊`, `II师姐`, `ii天`, `ii个字`) → `二` / `两`, `百!` / `三十!` → `百丈` / `三十丈`, `联` → `朕` (`trẫm`)
-       - High-frequency words: `苌` → `长` (278× in corpus), `自已` → `自己`, `苍育`/`苍言`/`茶穹`/`昌琼` → `苍穹`, `毕竞`/`毕意` → `毕竟`, `脆幽` → `诡幽`, `老大监` → `老太监`, `神显` → `神灵`, `基至` → `甚至`, `刹哪` → `刹那`, `颤料` → `颤抖`, `予头` → `矛头`, `户骸` → `尸骸`, `普升` → `晋升`, `忌禅` → `忌惮`, `哪` vs `那`, broken `[` / `]` or `【` / `】` quotes.
+   - **OCR Ghost-Name & Raw-Source Watchlist:** Upstream `piaotia.com` scans contain recurring OCR misreads. Before translating a batch, run the scanner on your target sequence range to surface exact OCR landmines in advance:
+     ```bash
+     python3 <skill_dir>/scripts/ocr_scan.py --from <start_seq> --to <end_seq>
+     ```
+     - **CRITICAL BOUNDARY RULE (Anti-Overcorrection):** Only normalize a character/word as an OCR typo when it clearly makes NO lexical or lore sense in context (e.g., `宁昌` when Thập Nhất hoàng tử speaks as `宁炎`, or broken glyphs like `苌` [139× in corpus], `自已`, `苍育`, `II牛`). **NEVER** "correct" a recurring or domain-plausible xianxia proper noun from *Quang Âm Chi Ngoại* into a more generic cliché — see the `legit` rules in `references/ocr-errors.json` (`夏仙` = **Hạ Tiên**, `神灵试体` = **Thần Linh thí thể**, `神灵的禁地`, `血脉子嗣`, `浮邪全族`, `魔羽大仙师`, `归墟`/`归虚`).
+     - **Context-gated OCR rules:** Never do blind find-and-replace on ambiguous characters — `联` → `朕` (only 10/142 occurrences are `朕`; most are `联系`/`联合`/`关联`), `袍` → `祂` (only 7/319 occurrences; most are literal robes), `施`/`袖` → `祂`, and `许清`/`许意`/`许着`/`许情` → `许青` must strictly follow the contextual patterns in `references/ocr-errors.json`.
+     - **Additional raw-source quirks to watch for:**
+       - **Mixed Traditional Chinese (`zh-Hant`) inside Simplified chapters:** ~61 chapters (mainly seq 002–070, plus 392–393) mix traditional glyphs (`後`, `於`, etc.) into `zh-Hans`, which can cause exact-string glossary lookups to miss.
+       - **Uploader watermarks:** Strip re-uploader credit lines (`本作品由...整理上传`, `请您收藏_（）`, e.g., seq 295, 296, 302) and literal `\n` artifacts.
+       - **Unpunctuated paragraph endings (~770 places across corpus):** Often indicate an OCR-split sentence across two paragraphs; inspect the next paragraph and merge if broken.
      - **Leading duplicate Qidian header (`p[0]`):** Starting around Ch.1012 (`seq 71`), raw `paragraphs[0]` often repeats the chapter title (`qidian_header`, e.g., `第1012章 打造最强大翼`). Always **omit** that duplicate `p[0]` header from translated `paragraphs` (since the web reader already renders `title_vi` as `<h1>`) and increment `merged_ocr_splits` by `1`.
-     - **Inline scraper pagination, `()` splits, & duplicate chapter headers:** Occasionally raw chapters contain embedded pagination tails (`这章没有结束，请点击下一页继续！`, `本小章还未完...`), mid-word `()` line splits (`邪()\n生圣地`, `多()\n少`), or duplicate mid-chapter/trailing chapter-title lines (`第九百八十章 主宰权柄.`). Strip embedded junk cleanly, merge split sentences, omit duplicate title lines from `paragraphs`, and increment `merged_ocr_splits` accordingly.
+     - **Inline scraper pagination, `()` splits, & duplicate chapter headers:** Strip embedded pagination tails (`这章没有结束，请点击下一页继续！`, `本小章还未完...`), merge mid-word `()` line splits (`邪()\n生圣地`), omit duplicate mid-chapter/trailing chapter-title lines (`第九百八十章 主宰权柄.`), and increment `merged_ocr_splits` accordingly.
 
 ### Step 2: Faithful Literary Draft (Paragraph Alignment)
 Translate **every paragraph** in `paragraphs` in exact order (`len(vi_paragraphs) == len(zh_paragraphs) - merged_ocr_splits`).
@@ -78,11 +83,20 @@ Write the translated chapter JSON to the target output directory (e.g., `transla
 }
 ```
 
-### Step 5: Deterministic QA Verification
+### Step 5: Deterministic QA Verification & Site Build
 Run the deterministic linter on every translated file before marking it done:
 
 ```bash
+# Single chapter
 python3 <skill_dir>/scripts/lint_translation.py <source_json> <translated_json> --glossary <skill_dir>/references/glossary.json
+
+# Full-corpus audit (checks casing drift, new_glossary_terms conflicts, and concept coverage)
+python3 <skill_dir>/scripts/lint_translation.py --all
 ```
 
-Fix **every** reported error (untranslated Hanzi/CJK characters, paragraph count mismatch, broken quotes, glossary violations, convert-ese calques) and re-run until exit code is `0`.
+Fix **every** reported error (untranslated Hanzi/CJK characters, paragraph count mismatch, broken quotes, glossary violations, convert-ese calques) and re-run until exit code is `0`. After finishing a batch, rebuild the static reader safely:
+
+```bash
+python3 build_site.py --dry-run   # validate first
+python3 build_site.py             # atomic build into docs/data
+```

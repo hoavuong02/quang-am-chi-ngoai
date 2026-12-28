@@ -21,7 +21,7 @@ Kết hợp **độ chuẩn xác & hệ thống thuật ngữ quen thuộc** c�
 | Đối tượng (Trung) | Xưng hô tiếng Việt | Ghi chú |
 |---|---|---|
 | Hứa Thanh / nam tu sĩ bình thường (`他`) | **`hắn`** | Tuyệt đối không dùng `anh ấy`, `cậu ấy`. |
-| Nữ nhân vật (`她`: Linh Nhi, Tử Huyền, Nữ Đế, Linh Hoàng, Nhị sư tỷ) | **`nàng`** | Không dùng `cô ấy`. Với Nữ Đế/Thần linh nữ có thể dùng `nàng` hoặc `bà/Ngài` tùy sắc thái uy nghiêm. |
+| Nữ nhân vật (`她`: Linh Nhi, Tử Huyền, Nữ Đế, Linh Hoàng, Nhị sư tỷ) | **`nàng`** | Không dùng `cô ấy`. Với Nữ Đế thống nhất dùng **`nàng`** (kể cả khi raw viết `祂`) khi lời kể gọi bằng thân phận thật. |
 | Thần linh cổ đại, Tàn Diện, Cổ Linh Hoàng, Nhân Tổ (`祂`) | **`Ngài`** (viết hoa) hoặc **`nó` / `tồn tại ấy`** (quỷ dị/thù địch) | Chỉ viết hoa `Ngài` khi nguyên tác dùng chữ `祂` mang vị cách thần linh tối cao. |
 | Đế vương / Hoàng thất tôn quý (Nhân Hoàng, Nữ Đế, Hoàng hậu) | **`ngài`** (viết thường) hoặc **`hắn`/`nàng`** (theo góc nhìn đối lập) | Thống nhất viết thường `ngài` trong lời kể trung tính về Nhân Hoàng để tách biệt với `Ngài` (`祂`) của Thần Linh. |
 | Lão giả đáng kính (Thất Gia, Viêm Huyền Tử) | **`lão` / `ông`** | `lão` mang đúng sắc thái tiên hiệp cổ điển. |
@@ -36,6 +36,23 @@ Kết hợp **độ chuẩn xác & hệ thống thuật ngữ quen thuộc** c�
 | Nhân Hoàng ↔ Ninh Viêm / Thập Nhất hoàng tử | Gọi tên thân mật **`Tiểu Thập Nhất`**, xưng **`ta`** | Vừa uy nghiêm vừa lạnh lùng thâm sâu. |
 | Ngang vai / Địch thủ | **`ta` – `ngươi`**, hoặc **`đạo hữu`** (lịch sự/châm biếm) | Không dùng `tôi` – `bạn` / `ông`. |
 | Vãn bối ↔ Tiền bối | **`tiền bối` – `vãn bối` / `ta`** | — |
+
+### Xưng hô khi nhân vật cải trang (từ seq 097+)
+Nguyên tắc: Chọn đại từ theo **người đang nhìn**, không theo thân phận thật.
+1. Lời kể gọi nhân vật bằng tên thật: dùng đại từ của người thật.
+2. Lời kể hoặc lời thoại theo góc nhìn của người không biết sự thật: dùng đại từ của thân phận giả.
+3. Trong một đoạn chỉ dùng một hệ đại từ. Nếu phải đổi góc nhìn giữa đoạn, nhắc lại tên thay cho đại từ.
+
+| Người thật | Thân phận giả | Lời kể gọi tên thật | Người ngoài nhìn vào |
+|---|---|---|---|
+| Hứa Thanh | Huyết Trần Tử (nam) | **`hắn`** | `hắn`, `gã` |
+| Nữ Đế | Lữ Lăng Tử, Chủ Tể thứ mười (nam) | **`nàng`** (thống nhất kể cả khi raw ghi `祂`) | `hắn`, `y` |
+| Trần Nhị Ngưu | Nguyệt Đông (nữ) | **`hắn`** | `nàng`, `ả` |
+
+- Hứa Thanh nói riêng với Nữ Đế: gọi `Bệ hạ`. Trước mặt người khác: gọi `Chủ Tể`.
+- Nữ Đế tự xưng `trẫm` khi raw ghi `朕` (chú ý lỗi OCR `联` trong `references/ocr-errors.json`).
+- Hứa Thanh và Nhị Ngưu nói riêng: giữ cặp `Đại sư huynh` – `Tiểu A Thanh`/`tiểu sư đệ`, dù Nhị Ngưu đang mang lốt nữ.
+- Số thứ tự Chủ Tể: `Chủ Tể thứ mười`, `Chủ Tể sơn thứ mười`.
 
 ## 4. Danh sách lỗi CẤM (Anti-Convert & Anti-AI-Slop)
 
