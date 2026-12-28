@@ -79,7 +79,7 @@ GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "古神": ("望古神灵", "望古神族", "远古神灵"),
     "吞天皇": ("吞天皇都", "吞天皇宫"),
     "离夏": ("距离夏仙",),
-    "知更": ("认知更",),
+    "知更": ("认知更", "感知更"),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)

@@ -57,7 +57,7 @@
     {"id": "word-chang", "cat": "word", "pattern": "苌", "fix": "长", "status": "confirmed", "origin": "skill"},
     {"id": "word-ziji", "cat": "word", "pattern": "自已", "fix": "自己", "status": "confirmed", "origin": "skill"},
     {"id": "word-yijing", "cat": "word", "pattern": "己经(?!历)|早巳|整个人己", "fix": "已…", "status": "confirmed", "origin": "new", "note": "Loại trừ 自己经历."},
-    {"id": "word-cangqiong", "cat": "word", "pattern": "苍育|苍言|茶穹|昌琼", "fix": "苍穹", "status": "confirmed", "origin": "skill"},
+    {"id": "word-cangqiong", "cat": "word", "pattern": "苍育|苍言|茶穹|昌琼|苍弯", "fix": "苍穹", "status": "confirmed", "origin": "skill"},
     {"id": "word-bijing", "cat": "word", "pattern": "毕竞|毕意", "fix": "毕竟", "status": "confirmed", "origin": "skill"},
     {"id": "word-guiyou", "cat": "word", "pattern": "脆幽", "fix": "诡幽", "status": "confirmed", "origin": "skill"},
     {"id": "word-taijian", "cat": "word", "pattern": "老大监", "fix": "老太监", "status": "confirmed", "origin": "skill"},
@@ -77,6 +77,7 @@
     {"id": "word-suoyi", "cat": "word", "pattern": "“所有(?=，封印与否)", "fix": "所以", "status": "confirmed", "origin": "new"},
     {"id": "word-xiangqian", "cat": "word", "pattern": "向前灵宝", "fix": "镶嵌灵宝", "status": "confirmed", "origin": "new"},
     {"id": "word-xiche", "cat": "word", "pattern": "吸撤", "fix": "吸扯", "status": "confirmed", "origin": "new"},
+    {"id": "word-boyi", "cat": "word", "pattern": "博奔", "fix": "博弈", "status": "confirmed", "origin": "new"},
 
     {"id": "junk-paren", "cat": "junk", "pattern": "\\(\\)", "fix": "xóa và nối câu", "status": "confirmed", "origin": "skill"},
     {"id": "junk-pager", "cat": "junk", "pattern": "这章没有结束，请点击下一页|本小章还未完", "fix": "xóa", "status": "confirmed", "origin": "skill"},
