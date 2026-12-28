@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "purpose": "Đề xuất bổ sung cho references/glossary.json. Chưa được gộp.",
+    "source": "new_glossary_terms trong 100 chương đã có và tên riêng tra từ raw seq 101–130."
+  },
+  "add": {
+    "characters": {
+      "西魔子": "Tây Ma Tử",
+      "林坤": "Lâm Khôn",
+      "冥炎子": "Minh Viêm Tử",
+      "夜磨子": "Dạ Ma Tử",
+      "仙术大帝": "Tiên Thuật Đại Đế",
+      "日炎上神": "Nhật Viêm Thượng Thần",
+      "云家少主": "Vân gia Thiếu chủ",
+      "张三": "Trương Tam",
+      "浮邪之子": "Phù Tà chi tử",
+      "毛怪": "Mao Quái",
+      "老太监": "lão thái giám",
+      "太子太傅": "Thái tử Thái phó",
+      "灵音之主": "Linh Âm chi chủ",
+      "焚火": "Phần Hỏa"
+    },
+    "locations_and_realms": {
+      "第九星环": "Đệ Cửu Tinh Hoàn",
+      "舍仙湖": "Xá Tiên hồ",
+      "妄生湖": "Vọng Sinh hồ",
+      "天东山": "Thiên Đông sơn",
+      "女儿国": "Nữ Nhi quốc",
+      "七狱天魔界": "Thất Ngục Thiên Ma giới",
+      "神明上荒": "Thần Minh Thượng Hoang",
+      "灵音": "Linh Âm",
+      "玄级圣地": "Huyền cấp Thánh địa",
+      "黄级圣地": "Hoàng cấp Thánh địa",
+      "冥域": "Minh vực",
+      "蕴仙万古河": "Uẩn Tiên Vạn Cổ hà",
+      "九罗大街": "phố Cửu La"
+    },
+    "factions_and_races": {
+      "云家": "Vân gia",
+      "创遗天族": "Sáng Di Thiên tộc",
+      "执剑部": "Chấp Kiếm bộ",
+      "神性生物": "sinh vật thần tính",
+      "八宗联盟": "liên minh Bát Tông"
+    },
+    "cultivation_and_concepts": {
+      "仙师": "Tiên sư",
+      "天魔": "Thiên Ma",
+      "天魔变": "Thiên Ma Biến",
+      "魔灵破朽": "Ma Linh Phá Hủ",
+      "命运神权": "Vận Mệnh thần quyền",
+      "至高神权": "Chí Cao thần quyền",
+      "紫月神权": "thần quyền Tử Nguyệt",
+      "抹去权柄": "quyền bính Xóa Bỏ",
+      "定数": "định số",
+      "变数": "biến số",
+      "冥莲": "Minh Liên",
+      "离今": "Ly Kim",
+      "合欢花": "Hợp Hoan hoa",
+      "炼仙炉鼎": "Luyện Tiên lô đỉnh",
+      "云天钟": "Vân Thiên chung",
+      "悭狗": "Khan cẩu",
+      "贪狗": "Tham cẩu",
+      "痴狗": "Si cẩu",
+      "恶狗": "Ác cẩu",
+      "崖狗": "Nhai cẩu",
+      "日晷": "Nhật Quỹ",
+      "神知": "thần tri",
+      "人族战旗": "chiến kỳ Nhân tộc",
+      "人族战鼓": "chiến cổ Nhân tộc",
+      "皇气": "hoàng khí",
+      "意境": "ý cảnh",
+      "气运之龙": "rồng khí vận",
+      "天刀": "Thiên Đao",
+      "大天罡": "Đại Thiên Cương",
+      "离夏历": "lịch Ly Hạ",
+      "朝霞光": "Triêu Hà quang"
+    }
+  },
+  "reject": {
+    "明冬": "Lỗi OCR của 玥冬 (Nguyệt Đông).",
+    "炎上神": "Mảnh cắt của 月炎上神, 星炎上神, 日炎上神.",
+    "赵中": "Mảnh cắt của 赵中恒 (Triệu Trung Hằng).",
+    "幽冥": "Mảnh cắt của 幽冥渊骸族; đứng riêng là từ thường.",
+    "千里冥域": "Không xuất hiện trong raw.",
+    "故事": "Từ thường (câu chuyện). Chỉ viết hoa khi là tên riêng trong ngữ cảnh.",
+    "深渊": "Từ thường (vực sâu).",
+    "无暇": "Lỗi OCR trong 无暇之神; đứng riêng nghĩa là không rảnh."
+  },
+  "needs_decision": {
+    "神权 đặt trước hay sau": "Glossary đang có Hạnh Vận thần quyền nhưng thần quyền Ách Vận. Nên chọn một kiểu cho cả 幸运神权, 厄运神权, 命运神权, 至高神权, 紫月神权.",
+    "望古初代古皇": "File 028 ghi Vọng Cổ Sơ Đại Cổ Hoàng; glossary có 望古初代皇 = Vọng Cổ Sơ Đại Hoàng. Cần xác định có phải cùng một người.",
+    "dạng '... chi ...'": "Nhiều mục worker đề xuất giữ nguyên '之' = 'chi' (Thần Đài chi hỏa, Chủ Tể chi tử). Nên đổi sang trật tự tiếng Việt trước khi đưa vào glossary."
+  }
+}
