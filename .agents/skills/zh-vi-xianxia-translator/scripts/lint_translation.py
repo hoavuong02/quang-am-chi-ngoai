@@ -80,6 +80,7 @@ GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "吞天皇": ("吞天皇都", "吞天皇宫"),
     "离夏": ("距离夏仙",),
     "知更": ("认知更", "感知更"),
+    "黑天": ("黑天与白昼",),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)

@@ -189,7 +189,13 @@
     "大魔王": "Đại Ma Vương",
     "周琳珊": "Chu Lâm San",
     "朦牲": "Mông Sinh",
-    "清辉": "Thanh Huy"
+    "清辉": "Thanh Huy",
+    "灵凰仙子": "Linh Hoàng tiên tử",
+    "觅明": "Mịch Minh",
+    "狐美人": "Hồ Mỹ Nhân",
+    "公孙青木": "Công Tôn Thanh Mộc",
+    "九岸之女": "Cửu Ngạn chi nữ",
+    "神厄": "Thần Ách"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -341,7 +347,10 @@
     "雷池": "Lôi trì",
     "掌灵宫": "Chưởng Linh cung",
     "真君殿": "Chân Quân điện",
-    "九岸洞天": "Cửu Ngạn động thiên"
+    "九岸洞天": "Cửu Ngạn động thiên",
+    "极宫": "Cực cung",
+    "极光大殿": "Cực Quang đại điện",
+    "真君宫": "Chân Quân cung"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -402,7 +411,9 @@
     "道仙宗": "Đạo Tiên tông",
     "剑仙门": "Kiếm Tiên môn",
     "云门家族": "gia tộc Vân Môn",
-    "地灵一族": "tộc Địa Linh"
+    "地灵一族": "tộc Địa Linh",
+    "毒道司": "Độc Đạo ti",
+    "远山家": "Viễn Sơn gia"
   },
   "cultivation_and_concepts": {
     "凝气": "Ngưng Khí",
@@ -592,7 +603,13 @@
     "身业封": "Thân Nghiệp Phong",
     "意业封": "Ý Nghiệp Phong",
     "第四界": "Đệ Tứ giới",
-    "雷光": "Lôi Quang"
+    "雷光": "Lôi Quang",
+    "天理": "Thiên Lý",
+    "第一星辰": "Đệ Nhất Tinh Thần",
+    "秩序之宪": "Trật Tự chi hiến",
+    "并宇叠宙": "Tịnh Vũ Điệp Trụ",
+    "烙神令": "Lạc Thần lệnh",
+    "梦土之毒": "Mộng Thổ chi độc"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",

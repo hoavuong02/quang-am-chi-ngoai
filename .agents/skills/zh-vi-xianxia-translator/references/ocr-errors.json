@@ -29,6 +29,7 @@
     {"id": "name-wuxia", "cat": "name", "pattern": "无暇之神", "fix": "无瑕之神", "status": "confirmed", "origin": "new", "note": "无暇 đứng riêng nghĩa là không rảnh; chỉ sửa trong danh hiệu."},
     {"id": "name-mingyu", "cat": "name", "pattern": "冥羽大帝", "fix": "冥炎大帝", "status": "confirmed", "origin": "new", "note": "Đã xác nhận ở 112#51 theo ngữ cảnh 冥炎大帝闭关之地."},
     {"id": "name-lvling-drop", "cat": "name", "pattern": "吕凌(?=自身为)", "fix": "吕凌子", "status": "confirmed", "origin": "new", "note": "Đã xác nhận ở 124#110 rơi chữ 子."},
+    {"id": "name-limengtu", "cat": "name", "pattern": "李梦士", "fix": "李梦土", "status": "confirmed", "origin": "new"},
 
     {"id": "place-wanggu", "cat": "place", "pattern": "望克", "fix": "望古", "status": "confirmed", "origin": "skill"},
     {"id": "place-nanhuang", "cat": "place", "pattern": "南凤洲|喃凤洲", "fix": "南凰洲", "status": "confirmed", "origin": "skill"},
