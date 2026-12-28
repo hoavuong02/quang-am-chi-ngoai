@@ -203,7 +203,21 @@
     "十一仙主": "Thập Nhất Tiên Chủ",
     "蓝凫仙君": "Lam Phù Tiên Quân",
     "陈霸天": "Trần Bá Thiên",
-    "昆吾": "Côn Ngô"
+    "昆吾": "Côn Ngô",
+    "星眸": "Tinh Mâu",
+    "星眸鸾下": "Tinh Mâu Loan Hạ",
+    "离诛": "Ly Tru",
+    "离诛神皇": "Ly Tru Thần Hoàng",
+    "离诛神主": "Ly Tru Thần Chủ",
+    "痛苦之神": "Thống Khổ Chi Thần",
+    "海草": "Hải Thảo",
+    "青天": "Thanh Thiên",
+    "青主": "Thanh Chủ",
+    "毕摩司": "Tất Ma Ti",
+    "血云道人": "Huyết Vân đạo nhân",
+    "寂道真君": "Tịch Đạo Chân Quân",
+    "寂道仙君": "Tịch Đạo Tiên Quân",
+    "将主": "Tướng Chủ"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -371,7 +385,13 @@
     "接引宇宙": "Tiếp Dẫn vũ trụ",
     "道炼宇宙": "Đạo Luyện vũ trụ",
     "英仙陵": "Anh Tiên lăng",
-    "神国": "thần quốc"
+    "神国": "thần quốc",
+    "第四星环": "Đệ Tứ Tinh Hoàn",
+    "红星": "Hồng tinh",
+    "替灵星": "Thế Linh tinh",
+    "神灵监狱": "ngục giam Thần Linh",
+    "天无带": "Thiên Vô đới",
+    "无尽海": "Vô Tận Hải"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -437,7 +457,10 @@
     "远山家": "Viễn Sơn gia",
     "浑天皇族": "Hỗn Thiên hoàng tộc",
     "浑天族": "Hỗn Thiên tộc",
-    "筹物司": "Trù Vật ti"
+    "筹物司": "Trù Vật ti",
+    "念鳞军": "Niệm Lân quân",
+    "送葬队": "đội Tống Táng",
+    "摸尸队": "đội mò xác"
   },
   "cultivation_and_concepts": {
     "凝气": "Ngưng Khí",
@@ -639,7 +662,11 @@
     "铁签": "thiết thiêm",
     "九色冰": "cửu sắc băng",
     "仙简": "tiên giản",
-    "免征令": "Miễn Chinh lệnh"
+    "免征令": "Miễn Chinh lệnh",
+    "从神": "tòng thần",
+    "道幡": "đạo phiên",
+    "道种": "đạo chủng",
+    "仙基": "tiên cơ"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
