@@ -53,6 +53,7 @@ OCR_GHOST_PATTERNS = [
     (re.compile(r"\bNam Phượng Châu\b"), "OCR misread for 南凰洲 ('Nam Hoàng Châu')"),
     (re.compile(r"\bBắc Minh Vương tộc\b|\bBản Mệnh Vương tộc\b"), "OCR misread for 北命王族 ('Bắc Mệnh Vương tộc')"),
     (re.compile(r"\bMinh Đông\b"), "OCR ghost name for 玥冬 ('Nguyệt Đông')"),
+    (re.compile(r"\bThái Tư\b"), "canonical rendering of 太司 in Quang Âm Chi Ngoại is 'Thái Ti' (Thái Ti tiên môn / Thái Ti Độ Ách sơn)"),
     (re.compile(r"\bVương Lưu Trần\b|\bNgọc Lưu Tọa\b"), "OCR misread for 玉琉尘 ('Ngọc Lưu Trần')"),
     (re.compile(r"\bKim Điểu\b"), "OCR misread for 金乌 ('Kim Ô')"),
     (re.compile(r"\bTiểu Á Ba\b"), "OCR misread for 小哑巴 ('Tiểu Câm')"),

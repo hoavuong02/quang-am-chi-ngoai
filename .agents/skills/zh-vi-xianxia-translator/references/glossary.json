@@ -225,7 +225,7 @@
     "东帝道台": "Đông Đế đạo đài",
     "界源荒川": "Giới Nguyên Hoang Xuyên",
     "凤鸟大殿": "Phượng Điểu đại điện",
-    "太司度厄山": "Thái Tư Độ Ách sơn",
+    "太司度厄山": "Thái Ti Độ Ách sơn",
     "仙术阁": "Tiên Thuật các"
   },
   "factions_and_races": {
@@ -271,13 +271,14 @@
     "捕凶司": "Bổ Hung ti",
     "天狗": "Thiên Cẩu",
     "兰家": "Lan gia",
-    "太司仙门": "Thái Tư tiên môn",
+    "太司仙门": "Thái Ti tiên môn",
     "木灵族": "Mộc Linh tộc",
     "古灵族": "Cổ Linh tộc",
     "辽玄族": "Liêu Huyền tộc",
     "刑狱司": "Hình Ngục ti",
     "冰河宗": "Băng Hà tông",
-    "离途教": "Ly Đồ giáo"
+    "离途教": "Ly Đồ giáo",
+    "太司": "Thái Ti"
   },
   "cultivation_and_concepts": {
     "凝气": "Ngưng Khí",
@@ -386,10 +387,12 @@
     "玄天妖月丹": "Huyền Thiên Yêu Nguyệt đan",
     "大仙师": "Đại Tiên sư",
     "许愿之面": "Hứa Nguyện Chi Diện",
-    "影烛": "Ảnh Chúc"
+    "影烛": "Ảnh Chúc",
+    "太司血意境": "Thái Ti huyết ý cảnh"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
-    "夏仙 vs 下仙": "Cả hai đều đọc Hán-Việt là Hạ Tiên — phân biệt theo ngữ cảnh: 夏仙 là hệ/tộc Hạ Tiên từ Hậu Thổ từng đánh Hoàng Thiên Thần tộc; 下仙 là cảnh giới tiên cấp thấp (đối ứng Thượng Tiên) để vượt Nguyên Thủy Hải sang Đệ Ngũ Tinh Hoàn."
+    "夏仙 vs 下仙": "Cả hai đều đọc Hán-Việt là Hạ Tiên — phân biệt theo ngữ cảnh: 夏仙 là hệ/tộc Hạ Tiên từ Hậu Thổ từng đánh Hoàng Thiên Thần tộc; 下仙 là cảnh giới tiên cấp thấp (đối ứng Thượng Tiên) để vượt Nguyên Thủy Hải sang Đệ Ngũ Tinh Hoàn.",
+    "太司 (Thái Ti) vs 司厄族 / 大司权 (Tư)": "太司 bắt buộc dịch là Thái Ti (Thái Ti tiên môn, Thái Ti Độ Ách sơn, Thái Ti huyết ý cảnh) theo chuẩn từ đầu truyện Quang Âm Chi Ngoại — tuyệt đối không đổi thành Thái Tư. Các danh từ khác như 司厄族 (Tư Ách tộc), 大司权 (Đại Tư Quyền), 司命之神 (Tư Mệnh Chi Thần) vẫn giữ Tư."
   }
 }
