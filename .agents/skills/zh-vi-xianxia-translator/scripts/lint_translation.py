@@ -76,7 +76,7 @@ OCR_GHOST_PATTERNS = [
 
 # Compounds in Chinese source that legitimately contain a shorter glossary key without referring to it
 GLOSSARY_SUBSTRING_EXCLUSIONS = {
-    "古神": ("望古神灵", "望古神族", "远古神灵"),
+    "古神": ("望古神灵", "望古神族", "远古神灵", "望古神尊"),
     "吞天皇": ("吞天皇都", "吞天皇宫"),
     "离夏": ("距离夏仙",),
     "知更": ("认知更", "感知更", "全知更"),
@@ -84,6 +84,7 @@ GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "人族": ("类人族",),
     "千军": ("上千军团",),
     "灵皇": ("大灵皇朝",),
+    "外海": ("岛屿外海浪",),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)

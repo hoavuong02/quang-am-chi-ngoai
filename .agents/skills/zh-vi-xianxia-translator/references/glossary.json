@@ -233,7 +233,16 @@
     "柳玄机": "Liễu Huyền Cơ",
     "陈墨": "Trần Mặc",
     "陈飞源": "Trần Phi Nguyên",
-    "婷玉": "Đình Ngọc"
+    "婷玉": "Đình Ngọc",
+    "许愿之神": "Hứa Nguyện Chi Thần",
+    "巨灵神尊": "Cự Linh Thần Tôn",
+    "黑塔神尊": "Hắc Tháp Thần Tôn",
+    "望主": "Vọng Chủ",
+    "鬼帝": "Quỷ Đế",
+    "星眸神女": "Tinh Mâu thần nữ",
+    "灵凡子": "Linh Phàm Tử",
+    "净古": "Tịnh Cổ",
+    "炎日": "Viêm Nhật"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -412,7 +421,11 @@
     "记忆海": "Ký Ức hải",
     "真名长河": "Chân Danh trường hà",
     "巨红星": "Cự Hồng tinh",
-    "星宫": "Tinh cung"
+    "星宫": "Tinh cung",
+    "厚土星环": "Hậu Thổ Tinh Hoàn",
+    "古灵死国": "Cổ Linh tử quốc",
+    "鬼洞": "Quỷ động",
+    "忘川河": "Vong Xuyên Hà"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -699,7 +712,12 @@
     "平行宪": "Bình Hành hiến",
     "神明脐带": "dây rốn Thần Minh",
     "天命花": "Thiên Mệnh hoa",
-    "极光纪元": "Cực Quang kỷ nguyên"
+    "极光纪元": "Cực Quang kỷ nguyên",
+    "诡物源初祭": "Quỷ Vật Nguyên Sơ Tế",
+    "红月": "Hồng Nguyệt",
+    "源光": "nguyên quang",
+    "维之律": "Duy chi luật",
+    "人间剑": "Nhân Gian kiếm"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
