@@ -83,6 +83,7 @@ GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "黑天": ("黑天与白昼",),
     "人族": ("类人族",),
     "千军": ("上千军团",),
+    "灵皇": ("大灵皇朝",),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)

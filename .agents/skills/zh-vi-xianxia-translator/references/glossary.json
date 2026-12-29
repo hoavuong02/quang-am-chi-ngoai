@@ -224,7 +224,16 @@
     "极青真君": "Cực Thanh Chân Quân",
     "永恒神皇": "Vĩnh Hằng Thần Hoàng",
     "觅明神主": "Mịch Minh Thần Chủ",
-    "飞宇": "Phi Vũ"
+    "飞宇": "Phi Vũ",
+    "觅明仙主": "Mịch Minh Tiên Chủ",
+    "玄壶仙主": "Huyền Hồ Tiên Chủ",
+    "命图神尊": "Mệnh Đồ Thần Tôn",
+    "明哲神主": "Minh Triết Thần Chủ",
+    "孔祥龙": "Khổng Tường Long",
+    "柳玄机": "Liễu Huyền Cơ",
+    "陈墨": "Trần Mặc",
+    "陈飞源": "Trần Phi Nguyên",
+    "婷玉": "Đình Ngọc"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -472,7 +481,10 @@
     "筹物司": "Trù Vật ti",
     "念鳞军": "Niệm Lân quân",
     "送葬队": "đội Tống Táng",
-    "摸尸队": "đội mò xác"
+    "摸尸队": "đội mò xác",
+    "冥骨族": "Minh Cốt tộc",
+    "天节族": "Thiên Tiết tộc",
+    "图灵一族": "tộc Đồ Linh"
   },
   "cultivation_and_concepts": {
     "凝气": "Ngưng Khí",
@@ -684,7 +696,10 @@
     "神引": "thần dẫn",
     "残月": "Tàn Nguyệt",
     "玄幽炼神诀": "Huyền U Luyện Thần Quyết",
-    "平行宪": "Bình Hành hiến"
+    "平行宪": "Bình Hành hiến",
+    "神明脐带": "dây rốn Thần Minh",
+    "天命花": "Thiên Mệnh hoa",
+    "极光纪元": "Cực Quang kỷ nguyên"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
