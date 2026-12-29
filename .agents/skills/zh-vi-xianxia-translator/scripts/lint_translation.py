@@ -85,6 +85,9 @@ GLOSSARY_SUBSTRING_EXCLUSIONS = {
     "千军": ("上千军团",),
     "灵皇": ("大灵皇朝",),
     "外海": ("岛屿外海浪",),
+    "裂空": ("撕裂空间",),
+    "青主": ("许青主干",),
+    "煌天": ("煌煌天威",),
 }
 
 # Soft style warnings (capitalization drift & consecutive filler openers)

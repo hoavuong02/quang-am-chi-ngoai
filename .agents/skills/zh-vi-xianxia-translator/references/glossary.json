@@ -242,7 +242,9 @@
     "星眸神女": "Tinh Mâu thần nữ",
     "灵凡子": "Linh Phàm Tử",
     "净古": "Tịnh Cổ",
-    "炎日": "Viêm Nhật"
+    "炎日": "Viêm Nhật",
+    "诡明": "Quỷ Minh",
+    "希夷": "Hy Di"
   },
   "locations_and_realms": {
     "望古": "Vọng Cổ",
@@ -425,7 +427,11 @@
     "厚土星环": "Hậu Thổ Tinh Hoàn",
     "古灵死国": "Cổ Linh tử quốc",
     "鬼洞": "Quỷ động",
-    "忘川河": "Vong Xuyên Hà"
+    "忘川河": "Vong Xuyên Hà",
+    "朝霞山": "Triêu Hà sơn",
+    "诡界": "Quỷ giới",
+    "太古城": "thành Thái Cổ",
+    "无双平原": "bình nguyên Vô Song"
   },
   "factions_and_races": {
     "人族": "Nhân tộc",
@@ -717,7 +723,10 @@
     "红月": "Hồng Nguyệt",
     "源光": "nguyên quang",
     "维之律": "Duy chi luật",
-    "人间剑": "Nhân Gian kiếm"
+    "人间剑": "Nhân Gian kiếm",
+    "望古之镜": "Vọng Cổ chi kính",
+    "祈神节": "lễ Kỳ Thần",
+    "许愿面具": "mặt nạ Hứa Nguyện"
   },
   "special_notes": {
     "灵凰 vs 灵皇": "Cả hai đều đọc Hán-Việt là Linh Hoàng — phân biệt theo ngữ cảnh: 灵凰 là nữ nhân vật ở Tiên cung/Cực Quang Thiếu chủ; 灵皇 (古灵皇) là Cổ Linh Hoàng ở Linh Uyên.",
